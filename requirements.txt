@@ -1,0 +1,12 @@
+# Версії бібліотек, на яких перевірено код (Python 3.12, Windows 11, RTX 4060 Ti).
+# Встановлення:  pip install -r requirements.txt
+# PyTorch з підтримкою CUDA 12.8 береться з окремого сервера PyTorch:
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+timm==1.0.31
+open_clip_torch==4.2.2
+numpy==2.5.4
+pandas==3.1.1
+tqdm==4.70.1
+pyyaml==6.0.3

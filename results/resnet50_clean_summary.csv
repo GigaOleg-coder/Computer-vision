@@ -1,0 +1,2 @@
+run,model,pretrain,augmix,seed,clean_accuracy,mean_corrupted_accuracy,mean_corruption_error,accuracy_drop,relative_accuracy_drop,n_corruptions,limit
+resnet50_clean,resnet50,imagenet,False,42,0.9594,0.7241973333333334,0.27580266666666664,0.23520266666666667,0.2451560002779515,15,

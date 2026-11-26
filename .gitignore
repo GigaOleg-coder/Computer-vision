@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Проєкт: великі файли не комітимо ---
+# Датасети (CIFAR-10, CIFAR-10-C) - кожен скачує сам, див. README
+data/*
+!data/.gitkeep
+# Ваги моделей після донавчання (сотні МБ)
+checkpoints/

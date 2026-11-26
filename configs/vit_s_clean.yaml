@@ -1,0 +1,7 @@
+# Донавчання ViT-S на чистому CIFAR-10.
+model: vit_s
+run_name: vit_s_clean
+epochs: 5
+batch_size: 64
+lr: 0.0001
+augmix: false

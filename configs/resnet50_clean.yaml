@@ -1,0 +1,8 @@
+# Донавчання ResNet-50 на чистому CIFAR-10 (базова модель).
+# Запуск: python src/finetune.py --config configs/resnet50_clean.yaml --seed 42
+model: resnet50
+run_name: resnet50_clean
+epochs: 5
+batch_size: 64
+lr: 0.01
+augmix: false

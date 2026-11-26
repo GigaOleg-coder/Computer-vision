@@ -1,0 +1,7 @@
+# ResNet-50 з AugMix (Настя). Усе як у resnet50_clean.yaml, крім augmix.
+model: resnet50
+run_name: resnet50_augmix
+epochs: 5
+batch_size: 64
+lr: 0.01
+augmix: true
